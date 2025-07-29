@@ -1,3 +1,3 @@
 Welcome to the [Earny Cup](Facebook.com/earnymomentshow)
 
-Www.Earnygames.leaguerepublic.com
+Https://Www.Earnygames.leaguerepublic.com
